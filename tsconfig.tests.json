@@ -1,0 +1,9 @@
+﻿{
+  "compilerOptions": {
+    "target": "ES2020", "module": "CommonJS", "moduleResolution": "Node",
+    "strict": true, "skipLibCheck": true, "outDir": ".test-build",
+    "rootDir": ".", "types": [], "esModuleInterop": true
+  },
+  "include": ["lib/calculations/**/*.ts", "types/**/*.ts", "constants/**/*.ts"]
+}
+
